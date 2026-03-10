@@ -1,0 +1,298 @@
+:root {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: #0f172a;
+  background: linear-gradient(145deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+body {
+  margin: 0;
+}
+
+main.app {
+  display: grid;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 420px));
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 24px 45px -20px rgba(15, 23, 42, 0.25);
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card h1,
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+button {
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: #2563eb;
+  color: white;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 30px -16px rgba(37, 99, 235, 0.65);
+}
+
+button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  text-align: left;
+  gap: 0.4rem;
+}
+
+.auth-form input {
+  border: 1px solid #cbd5f5;
+  border-radius: 0.6rem;
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+}
+
+.error {
+  color: #b91c1c;
+  background: rgba(248, 113, 113, 0.15);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  margin: 0;
+}
+
+.session-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.results {
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+.results ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.75rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.results li {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #cbd5f5;
+  background: white;
+}
+
+.results pre {
+  margin: 0;
+  font-size: 0.85rem;
+  background: rgba(15, 23, 42, 0.05);
+  border-radius: 0.6rem;
+  padding: 0.75rem;
+  overflow: auto;
+}
+
+code {
+  font-family: "Source Code Pro", Consolas, "Courier New", monospace;
+  background: rgba(15, 23, 42, 0.08);
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.4rem;
+}
+
+.admin-card {
+  grid-column: 1 / -1;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.table-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.table-panel {
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.85);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.table-panel header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.table-panel h3 {
+  margin: 0;
+}
+
+.table-panel .meta {
+  margin: 0.1rem 0;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.subtle-button {
+  background: transparent;
+  color: #2563eb;
+  border: 1px solid rgba(37, 99, 235, 0.35);
+  border-radius: 0.6rem;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.subtle-button:hover:not(:disabled) {
+  background: rgba(37, 99, 235, 0.12);
+  color: #1d4ed8;
+}
+
+.table-data {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.table-data ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 320px;
+  overflow: auto;
+}
+
+.table-data li {
+  border: 1px solid #cbd5f5;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.table-data pre {
+  margin: 0;
+  font-size: 0.85rem;
+  background: rgba(15, 23, 42, 0.05);
+  border-radius: 0.6rem;
+  padding: 0.75rem;
+  overflow: auto;
+}
+
+.table-data button {
+  align-self: flex-start;
+  background: #dc2626;
+}
+
+.table-data button:hover:not(:disabled) {
+  box-shadow: 0 18px 30px -16px rgba(220, 38, 38, 0.45);
+}
+
+.table-actions {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.json-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.json-form textarea {
+  border: 1px solid #cbd5f5;
+  border-radius: 0.6rem;
+  padding: 0.75rem;
+  font-family: "Source Code Pro", Consolas, "Courier New", monospace;
+  font-size: 0.85rem;
+  min-height: 160px;
+  resize: vertical;
+}
+
+.json-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+.json-form .inline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.json-form input {
+  border: 1px solid #cbd5f5;
+  border-radius: 0.6rem;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 920px) {
+  .admin-card {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  main.app {
+    padding: 2rem 1.2rem;
+  }
+}

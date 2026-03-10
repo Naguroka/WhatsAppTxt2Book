@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whatsapp-txt2book"
+version = "0.1.0"
+description = "Modular multi-tenant WhatsApp booking automation platform"
+authors = [{name = "Your Company", email = "contact@example.com"}]
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Proprietary"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Framework :: FastAPI",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Operating System :: OS Independent"
+]
+dependencies = [
+    "fastapi>=0.110,<0.112",
+    "uvicorn[standard]>=0.23,<0.25",
+    "pydantic>=2.5,<3.0",
+    "pydantic-settings>=2.2,<3.0",
+    "sqlalchemy[asyncio]>=2.0,<3.0",
+    "alembic>=1.13,<2.0",
+    "asyncpg>=0.29,<0.30",
+    "aiosqlite>=0.19,<0.20",
+    "httpx>=0.24,<0.28",
+    "python-dateutil>=2.8,<3.0",
+    "dateparser>=1.1,<2.0",
+    "phonenumberslite>=8.13,<9.0",
+    "python-dotenv>=1.0,<2.0",
+    "tenacity>=8.2,<9.0",
+    "structlog>=24.1,<25.0"
+]
+
+[project.optional-dependencies]
+twilio = ["twilio>=9.0,<10.0"]
+dev = ["pytest>=7.4,<8.0", "pytest-asyncio>=0.21,<0.24"]
+
+[project.urls]
+"Homepage" = "https://apai.com/whatsapp-txt2book"
+"Documentation" = "https://apai.com/whatsapp-txt2book/docs"
+"Source" = "https://apai.com/whatsapp-txt2book/repo"
+"Issues" = "https://apai.com/whatsapp-txt2book/issues"
